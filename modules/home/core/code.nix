@@ -46,8 +46,8 @@ in {
         threads_sidebar.position = "right";
         tool_permissions.default = "allow";
         default_model = {
-          provider = "amanai";
-          model = "amanai/claude-sonnet-5";
+          provider = "9router";
+          model = "claude-auto-route";
           effort = "low";
           enable_thinking = true;
         };
@@ -55,12 +55,12 @@ in {
       language_models = {
         ollama.api_url = "http://localhost:11434";
         openai_compatible = {
-          amanai = {
-            api_url = "https://api.amanai.dev/v1";
-            available_models = map (model: {
-              name = "amanai/${model}";
-              max_tokens = 200000;
-              max_output_tokens = 32000;
+          "9router" = {
+            api_url = "https://ai-router.proxy.satr14.my.id/v1";
+            available_models = map (name: {
+              inherit name;
+              max_tokens = 1000000;
+              max_output_tokens = 64000;
               capabilities = {
                 tools = true;
                 images = false;
@@ -71,9 +71,10 @@ in {
                 max_tokens_parameter = false;
               };
             }) [
-              "claude-haiku-5.5" "claude-sonnet-5.5" "claude-opus-5.5"
-              "deepseek-v4-flash" "deepseek-v4-pro"
-              "kimi-k3" "glm-5.3"
+              "claude-fallbacks" "claude-auto-route" "paid-smart-route"
+              # "claude-haiku-5.5" "claude-sonnet-5.5" "claude-opus-5.5"
+              # "deepseek-v4-flash" "deepseek-v4-pro"
+              # "kimi-k3" "glm-5.3"
             ];
           };
         };
