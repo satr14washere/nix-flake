@@ -69,6 +69,10 @@
         require("bufferline").setup()
         require("nvim-tree").setup()
         vim.lsp.enable('nixd')
+        vim.g.suda_smart_edit = 1
+        vim.api.nvim_create_user_command("SR", "SudaRead", {})
+        vim.api.nvim_create_user_command("SW", "SudaWrite", {})
+
         vim.api.nvim_create_autocmd("VimEnter", {
           callback = function()
             vim.cmd("set nu rnu")
