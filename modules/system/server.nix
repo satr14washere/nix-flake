@@ -14,6 +14,7 @@ in {
     ./homelab/control.nix
     ./homelab/notify.nix
     ./homelab/search.nix
+    ./homelab/music.nix
     ./homelab/media.nix
     ./homelab/proxy.nix
     ./homelab/auth.nix
