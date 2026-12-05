@@ -1,8 +1,8 @@
 { pkgs, ... }: {
   services.navidrome = {
     enable = true;
-    plugins = with pkgs.navidromePlugins; [
-      # audiomuseai
+    plugins = with pkgs.pkgsCross.wasi32.navidromePlugins; [
+      audiomuseai
       apple-music
       listenbrainz-daily-playlist
       discord-rich-presence
