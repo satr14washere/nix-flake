@@ -2,7 +2,7 @@
   services.navidrome = {
     enable = true;
     plugins = with pkgs.navidromePlugins; [
-      audiomuseai
+      # audiomuseai
       apple-music
       listenbrainz-daily-playlist
       discord-rich-presence
