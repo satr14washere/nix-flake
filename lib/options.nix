@@ -50,6 +50,7 @@ in {
       [ "Traefik" "traefikproxy" "https://dynamic.proxy.${domain}/dashboard/" "" ]
       [ "Immich" "immich" "https://gallery.proxy.${domain}" "http://localhost:2283/" ]
       [ "Jellyfin" "jellyfin" "https://media.proxy.${domain}" "http://localhost:8096/" ]
+      [ "Navidrome" "youtubemusic" "https://music.proxy.${domain}" "http://localhost:4533/" ]
       [ "VaultWarden" "vaultwarden" "https://pass.proxy.${domain}" "http://localhost:8060/" ]
       [ "Ollama" "ollama" "https://ai.proxy.${domain}" "http://localhost:8080/" ]
       [ "Ntfy" "ntfy" "https://notify.proxy.${domain}" "http://localhost:8067/" ]
@@ -79,6 +80,7 @@ in {
         "dynamic"    = d "http://localhost:8082";
         "search"     = d "http://localhost:8091";
         "notify"     = d "http://localhost:8067";
+        "music"      = d "http://localhost:4533";
         "media"      = d "http://localhost:8096";
         "pass"       = d "http://localhost:8060";
         "auth"       = d "http://localhost:1411";
