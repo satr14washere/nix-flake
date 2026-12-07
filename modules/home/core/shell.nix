@@ -29,6 +29,7 @@
         export DISPLAY=":0"
         export EDITOR="nvim"
         export PORT="3000"
+        export LESS="-S"
       '';
       shellAliases = {
         "cd-gvfs" = "cd /run/user/$(id -u)/gvfs";
