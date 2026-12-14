@@ -23,10 +23,10 @@
   ];
   blocked = [
     # LOCK IN
-    "instagram"
-    "youtube"
-    "minecraft"
-    "steam"
+    #"instagram"
+    #"youtube"
+    #"minecraft"
+    #"steam"
   ];
 in {
   services.adguardhome = {
