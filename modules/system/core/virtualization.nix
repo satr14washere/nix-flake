@@ -1,7 +1,13 @@
 { ... }: {
   virtualisation = {
     # waydroid.enable = true;
-    docker.enable = true;
+    docker = {
+      enable = true;
+      listenOptions = [
+        "/run/docker.sock"
+        "127.0.0.1:2375"
+      ];
+    };
     # libvirtd = {
     #   enable = true;
     #   qemu = {
