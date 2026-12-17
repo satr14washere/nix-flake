@@ -35,6 +35,7 @@ in {
     port = 8088;
     mutableSettings = false;
     settings = {
+      http.doh.insecure_enabled = true;
       dns = {
         upstream_dns = [ "https://security.cloudflare-dns.com/dns-query" ];
         bootstrap_dns = [ "1.1.1.2" "1.0.0.2" ];
