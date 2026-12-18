@@ -26,7 +26,8 @@ in {
       dnsProvider = "cloudflare";
       # ^^^contents: CLOUDFLARE_DNS_API_TOKEN=XXXXX
       dnsResolver = "1.1.1.1:53";
-      dnsPropagationCheck = false;
+      dnsAuthoritativePropagationCheck = false;
+      dnsRecursivePropagationCheck = false;
     };
   };
   
