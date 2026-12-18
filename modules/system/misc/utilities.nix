@@ -75,8 +75,10 @@
     coreutils-full
     jq
     lsof
+    openssl
 
     # Nix & Development
+    multipath-tools
     rcon-cli
     dconf2nix
     home-manager
