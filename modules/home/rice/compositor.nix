@@ -19,6 +19,7 @@
           enable = true;
         };
         keyboard.xkb.options = "caps:none";
+        touchpad.tap = false;
       };
       
       environment = {
