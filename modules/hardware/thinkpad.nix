@@ -12,7 +12,7 @@
     ./core/tpm.nix
   ];
 
-  systemd.coredump.extraConfig = "Storage=none";
+  systemd.coredump.settings.Coredump = { Storage = "none"; ProcessSizeMax = 0; };
   # ^^^ coredumps consume every single bit of disk space on every resume from suspend
   
   boot = {
