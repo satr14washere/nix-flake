@@ -34,6 +34,11 @@ in {
     ./base.nix
   ];
 
+  boot.binfmt = {
+    emulatedSystems = [ "aarch64-linux" ];
+    registrations.aarch64-linux.fixBinary = true;
+  };
+  
   users.users.root.openssh.authorizedKeys.keys = homelab.ssh-keys;
   
   services = {

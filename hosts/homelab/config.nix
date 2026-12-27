@@ -6,6 +6,4 @@
     ../../modules/system/server.nix
     ../../modules/system/user.nix
   ];
-
-  boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
 }
