@@ -70,6 +70,7 @@ in {
     kdePackages.kdenlive
 
     virt-manager
+    ventoy-full-qt
     remmina
     moonlight-qt
     gpu-screen-recorder
