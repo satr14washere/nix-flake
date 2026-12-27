@@ -34,15 +34,6 @@
         "ctrl+backspace" = "send_text all \\x17";
       };
     };
-    ranger = {
-      enable = true;
-      aliases = {
-        "sh" = "shell zsh";
-        "zed" = "shell zeditor .";
-        "vim" = "shell vim";
-        "img" = "shell eog .";
-      };
-    };
     btop = {
       enable = true;
       settings = {
