@@ -68,6 +68,7 @@
     ffmpeg
 
     # CLI Essentials
+    ripgrep
     vim
     wget
     curl
