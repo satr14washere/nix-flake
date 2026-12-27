@@ -45,7 +45,6 @@ in {
       [ "Forgejo" "forgejo" "https://git.${domain}" "http://localhost:5080/" ]
       [ "Copyparty" "files" "https://cdn.${domain}" "http://localhost:3923/" ]
       [ "Cockpit" "cockpit" "https://control.proxy.${domain}" "http://localhost:9090/" ]
-      [ "CodeServer" "coder" "https://code.proxy.${domain}" "http://localhost:8443/" ]
       [ "AdGuardHome" "adguard" "https://dns.proxy.${domain}" "http://localhost:8088/" ]
       [ "Traefik" "traefikproxy" "https://dynamic.proxy.${domain}/dashboard/" "" ]
       [ "Immich" "immich" "https://gallery.proxy.${domain}" "http://localhost:2283/" ]
@@ -72,7 +71,6 @@ in {
       base = "proxy.${domain}";
       hosts = {
         "containers" = da "http://localhost:5001";
-        "code"       = da "http://localhost:8443";
         "dns"        = da "http://localhost:8088";
         
         "control"    = d "https://localhost:9090";
