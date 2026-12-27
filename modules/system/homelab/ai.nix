@@ -12,7 +12,7 @@
       ];
     };
     open-webui = {
-      enable = true;
+      enable = false;
       port = 8080;
       environmentFile = "/mnt/data/apps/ollama/.env";
       environment = {
