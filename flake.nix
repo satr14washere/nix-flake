@@ -19,11 +19,7 @@
     pkgs = import inputs.nixpkgs {
       system = "x86_64-linux";
       overlays = [ inputs.gl.overlay ];
-      config = {
-        allowUnfree = true;
-        allowInsecurePredicate = pkg: builtins.match "ventoy-.*" (pkg.pname or "") != null;
-
-      };
+      config.allowUnfree = true;
     };
     args = {
       inherit inputs;
