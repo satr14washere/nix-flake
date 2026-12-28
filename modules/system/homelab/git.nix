@@ -53,7 +53,7 @@ in
         user.ENABLE_FOLLOWING = false;
         repository = {
           DISABLE_STARS = true;
-          DISABLE_FORKS = true;
+          DISABLE_FORKS = false;
           ENABLE_PUSH_CREATE_USER = true;
         };
         mailer = rec {
